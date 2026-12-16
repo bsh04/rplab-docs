@@ -1,6 +1,6 @@
 # Configuration
 
-All settings live in `config.lua` (open, not escrowed). This page goes through it section by section in
+All settings live in `config.lua`. This page goes through it section by section in
 file order. Defaults are the values shipped in `config.lua`.
 
 Units used below: distances in **meters** unless the name says miles; `...Seconds` / `...Sec` in seconds,

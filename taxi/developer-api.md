@@ -4,8 +4,7 @@ How other resources talk to `rplab-taxi`, and how to port it to another framewor
 [installation.md](installation.md). For settings see [configuration.md](configuration.md). For the
 supported third-party resources see [integrations.md](integrations.md).
 
-These files ship unencrypted: `config.lua`, `locales/*.json`, `bridge/**`, `sql/*.sql`. Everything else
-can be escrowed. The names on this page are the stable surface. Server callbacks
+The whole resource ships unencrypted. The names on this page are the stable surface. Server callbacks
 (`lib.callback.register('rplab-taxi:server:*')`) and NUI callbacks are internal. They can change
 between versions.
 

@@ -4,8 +4,8 @@
 build a rating and unlock better tariffs. Owners without a car rent a cab at a taxi depot. Everything is
 run from one UI that opens as a tablet and as a phone app.
 
-The resource is protected with Asset Escrow. `config.lua`, `locales/`, `bridge/` and `sql/` stay open, so you
-can configure it, translate it and adapt it to your framework or scripts.
+The resource ships with its full source code, nothing is encrypted. Keep your settings in the overrides file
+(see Configuration), so updates don't overwrite them.
 
 <!-- screenshot: the tablet open in a cab, summary page with the earnings chart -->
 

@@ -1,7 +1,7 @@
 # Localization
 
 All texts - notifications, menus, the meter, the tablet and the phone app - come from the JSON files in
-`locales/`. They are not escrowed: you can edit any wording or add a language.
+`locales/`. You can edit any wording or add a language.
 
 ## Languages
 
