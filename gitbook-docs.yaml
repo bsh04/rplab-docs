@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: RPLab
+  structure:
+    - type: space
+      key: space-taxi
+      title: RPLab Taxi
+      path: taxi
+      default: true
+      content:
+        directory: ./taxi
+        language: en
