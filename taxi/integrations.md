@@ -38,7 +38,8 @@ Notes:
   inside a vehicle are always "press E" points.
 - **Fuel.** Used to fill a rented depot cab to 100. `ox_fuel` gets the `fuel` state bag; the others are called
   through the LegacyFuel-style `SetFuel` export.
-- **Keys.** Given for a rented depot cab. `qbx_vehiclekeys` gives keys on the server; the rest on the client.
+- **Keys.** Given for a rented depot cab. `qbx_vehiclekeys` and current `qb-vehiclekeys` (with the `GiveKeys`
+  server export) get them on the server; older `qb-vehiclekeys` and the rest on the client.
   `wasabi_carlock`, `qs-vehiclekeys` and `mk_vehiclekeys` follow the vendor's docs, not tested.
 - **Inventory.** Without ox_inventory the framework's item functions are used (qb-inventory, ps-inventory,
   lj-inventory, ESX inventory). Qbox items always go through ox_inventory; on Qbox without it items can't be

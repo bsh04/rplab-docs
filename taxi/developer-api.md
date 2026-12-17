@@ -345,8 +345,9 @@ Your phone should handle that message.
 
 Keys are given only for rented depot cabs:
 
-1. The server spawns the cab and calls `Bridge.GiveKeysServer(src, vehicle)`. It gives keys only for
-   `qbx_vehiclekeys` and returns `false` for everything else, including `'custom'`.
+1. The server spawns the cab and calls `Bridge.GiveKeysServer(src, vehicle, plate)`. It gives keys for
+   `qbx_vehiclekeys` and for `qb-vehiclekeys` versions with the `GiveKeys` server export, and returns `false`
+   for everything else, including `'custom'`.
 2. The client warps the driver in, waits until the plate set by the server has replicated, and calls
    `Bridge.GiveKeys(vehicle, plate)` (`bridge/client/common.lua`). With `Config.Keys = 'custom'`, that calls
    `Config.GiveKeys(vehicle, plate)`.
